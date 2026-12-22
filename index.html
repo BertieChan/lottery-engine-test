@@ -245,7 +245,7 @@ const CELL_HEIGHT=140;
 async function loadWinners(){
 
     const response=await fetch(
-        "https://lottery-api.bc-bertiechan.workers.dev/load?t=" + Date.now()
+        "https://lottery-test-api.bc-bertiechan.workers.dev/load?t=" + Date.now()
     );
 
     const data=await response.json();
@@ -257,7 +257,7 @@ async function loadWinners(){
 async function saveWinners(){
 
     await fetch(
-        "https://lottery-api.bc-bertiechan.workers.dev/save",
+        "https://lottery-test-api.bc-bertiechan.workers.dev/save",
         {
             method:"POST",
             headers:{
