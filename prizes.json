@@ -1,0 +1,15 @@
+{
+  "prizes":[
+    {
+      "name":"Grand Prize",
+      "quota":1
+    },
+    {
+      "name":"Silver Prize",
+      "quota":4
+    },
+    {
+      "name":"Third Prize",
+      "quota":5    }
+  ]
+}
